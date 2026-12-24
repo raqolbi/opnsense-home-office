@@ -13,6 +13,8 @@ The files behind the series *[OPNsense from Scratch](https://raqolbi.my.id/notes
 | `lab/isp-speed.sh` | gives the line of practice provider 1 a speed limit and a long queue | 19 |
 | `lab/isp-bad-page.sh` | a harmless page with one suspicious line, to test Suricata | 21 |
 | `scripts/where-is-it.sh` | walks from your cable to a web page, and stops at the first step that fails | 23 |
+| `scripts/redact.py` | takes the passwords and keys out of a configuration before you show it to anyone | 25 |
+| `scripts/check-rules.py` | looks for risky rules in a configuration | 25 |
 
 The addresses `203.0.113.0/24` and `198.51.100.0/24` are set aside for documentation and do not exist on the internet.
 

@@ -13,6 +13,8 @@ File-file di balik seri *[OPNsense dari Nol](https://raqolbi.my.id/id/notes/opns
 | `lab/isp-speed.sh` | memberi jalur penyedia latihan 1 batas kecepatan dan antrean panjang | 19 |
 | `lab/isp-bad-page.sh` | halaman tak berbahaya dengan satu baris mencurigakan, untuk menguji Suricata | 21 |
 | `scripts/where-is-it.sh` | berjalan dari kabel Anda sampai sebuah halaman web, dan berhenti di langkah pertama yang gagal | 23 |
+| `scripts/redact.py` | mengeluarkan kata sandi dan kunci dari berkas pengaturan sebelum Anda memperlihatkannya kepada siapa pun | 25 |
+| `scripts/check-rules.py` | mencari aturan berisiko di sebuah berkas pengaturan | 25 |
 
 Alamat `203.0.113.0/24` dan `198.51.100.0/24` disisihkan untuk dokumentasi dan tidak ada di internet.
 
