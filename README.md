@@ -10,6 +10,7 @@ The files behind the series *[OPNsense from Scratch](https://raqolbi.my.id/notes
 | `lab/isp-cgnat.sh` | lets practice provider 1 share one address among all its customers | 16 |
 | `vps/doorkeeper.sh` | a rented server that passes on your VPN without being able to read it | 16 |
 | `lab/isp-line.sh` | breaks the line of a practice provider, and mends it | 18 |
+| `lab/isp-speed.sh` | gives the line of practice provider 1 a speed limit and a long queue | 19 |
 
 The addresses `203.0.113.0/24` and `198.51.100.0/24` are set aside for documentation and do not exist on the internet.
 
