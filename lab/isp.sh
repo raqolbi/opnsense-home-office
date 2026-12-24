@@ -11,7 +11,7 @@ mapfile -t cards < <(ls /sys/class/net | grep -vxE "lo|$up" | sort)
 one=${cards[0]} two=${cards[1]}
 
 apt-get update -q > /dev/null
-DEBIAN_FRONTEND=noninteractive apt-get install -yq nftables dnsmasq iperf3 python3 < /dev/null > /dev/null 2>&1 || true
+DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=300 install -yq nftables dnsmasq iperf3 python3 < /dev/null > /dev/null 2>&1 || true
 
 echo net.ipv4.ip_forward=1 > /etc/sysctl.d/90-isp.conf
 sysctl -q --system
@@ -49,6 +49,9 @@ cat > /etc/dnsmasq.d/isp.conf << X
 interface=$one
 interface=$two
 bind-interfaces
+no-resolv
+server=1.1.1.1
+server=9.9.9.9
 dhcp-range=203.0.113.10,203.0.113.99,12h
 dhcp-range=198.51.100.10,198.51.100.99,12h
 X

@@ -7,6 +7,8 @@ The files behind the series *[OPNsense from Scratch](https://raqolbi.my.id/notes
 | File | What it is for | From part |
 | --- | --- | --- |
 | `lab/isp.sh` | turns a small Debian machine into two internet providers | 2 |
+| `lab/isp-cgnat.sh` | lets practice provider 1 share one address among all its customers | 16 |
+| `vps/doorkeeper.sh` | a rented server that passes on your VPN without being able to read it | 16 |
 
 The addresses `203.0.113.0/24` and `198.51.100.0/24` are set aside for documentation and do not exist on the internet.
 
