@@ -9,6 +9,7 @@ File-file di balik seri *[OPNsense dari Nol](https://raqolbi.my.id/id/notes/opns
 | `lab/isp.sh` | mengubah mesin Debian kecil menjadi dua penyedia internet | 2 |
 | `lab/isp-cgnat.sh` | membuat penyedia latihan 1 membagi satu alamat untuk semua pelanggannya | 16 |
 | `vps/doorkeeper.sh` | server sewaan yang meneruskan VPN Anda tanpa bisa membacanya | 16 |
+| `lab/isp-line.sh` | memutus jalur sebuah penyedia latihan, dan memperbaikinya | 18 |
 
 Alamat `203.0.113.0/24` dan `198.51.100.0/24` disisihkan untuk dokumentasi dan tidak ada di internet.
 
