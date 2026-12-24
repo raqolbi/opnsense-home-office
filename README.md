@@ -1,0 +1,19 @@
+# A network for a home and a small office, with OPNsense
+
+**English** · [Bahasa Indonesia](README.id.md)
+
+The files behind the series *[OPNsense from Scratch](https://raqolbi.my.id/notes/opnsense-from-scratch/)*: a firewall of your own, practised in a network that only exists on your computer.
+
+| File | What it is for | From part |
+| --- | --- | --- |
+| `lab/isp.sh` | turns a small Debian machine into two internet providers | 2 |
+
+The addresses `203.0.113.0/24` and `198.51.100.0/24` are set aside for documentation and do not exist on the internet.
+
+There are no passwords or keys in this repository.
+
+Each part of the series that changes a file has a tag, `part-NN`.
+
+## License
+
+[MIT](LICENSE)
