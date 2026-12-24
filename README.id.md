@@ -12,6 +12,7 @@ File-file di balik seri *[OPNsense dari Nol](https://raqolbi.my.id/id/notes/opns
 | `lab/isp-line.sh` | memutus jalur sebuah penyedia latihan, dan memperbaikinya | 18 |
 | `lab/isp-speed.sh` | memberi jalur penyedia latihan 1 batas kecepatan dan antrean panjang | 19 |
 | `lab/isp-bad-page.sh` | halaman tak berbahaya dengan satu baris mencurigakan, untuk menguji Suricata | 21 |
+| `scripts/where-is-it.sh` | berjalan dari kabel Anda sampai sebuah halaman web, dan berhenti di langkah pertama yang gagal | 23 |
 
 Alamat `203.0.113.0/24` dan `198.51.100.0/24` disisihkan untuk dokumentasi dan tidak ada di internet.
 
